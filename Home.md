@@ -7,6 +7,7 @@ ExplodeX 是基于 Explode-Kotlin 的研究之上，完全重写后的服务端�
 - Dyfused官方和空白的服务器群：746464090
 - 空白服服主空白：2539990262
 - 项目发起人和程序猿枫糖（Taskeren）：3070190799
+- Dyfused 官方 Discord：https://discord.gg/Jb9RRXgtNA
 - 与 Dyfused 相关的事宜请发送邮件到 r0yalist@outlook.com
 
 <!-- 这里放目录列表 -->
